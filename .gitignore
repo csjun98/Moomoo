@@ -1,0 +1,12 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Netlify CLI local state
+.netlify/
+
+# Node (in case we add functions later)
+node_modules/
